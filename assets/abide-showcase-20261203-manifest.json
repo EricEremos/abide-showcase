@@ -1,0 +1,34 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "Abide live site gidae-abide.pages.dev captured 3 Dec 2026",
+ "files": {
+  "abide-feature-1-20261203.png": {
+   "bytes": 544798,
+   "sha256": "57257daac2c6aa727f8fa99776913791eb0add6e454d834bd259c947bde73d24"
+  },
+  "abide-feature-2-20261203.png": {
+   "bytes": 355884,
+   "sha256": "c4014d62f568f67989fb2aece98f598136bf0c137780dfde16fe5a090595ecac"
+  },
+  "abide-film-20261203-9x16.mp4": {
+   "bytes": 8624032,
+   "sha256": "1a0358553e44adc1784899ed2a760897e97373f156503457a3bc870ca31837b8"
+  },
+  "abide-film-20261203.mp4": {
+   "bytes": 7763891,
+   "sha256": "56f6cb141b33bf153266c2908cf6b72a0190265df89d30d3014413065129dd0f"
+  },
+  "abide-hero-20261203.png": {
+   "bytes": 299302,
+   "sha256": "9fa404a819d40facad7bb81424fea2da431ff536c8ddc18f239f45027138321f"
+  },
+  "abide-poster-20261203.png": {
+   "bytes": 535122,
+   "sha256": "f15806b77141962f271531825345780fee9b3b6777daa23f396beff558710433"
+  },
+  "abide-teaser-20261203.gif": {
+   "bytes": 2640412,
+   "sha256": "5e5816f24df2b035c79ec27bb5ffb6b564d86295724ab1d4231188d39809f5e2"
+  }
+ }
+}
