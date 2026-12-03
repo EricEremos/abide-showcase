@@ -11,12 +11,12 @@
    "sha256": "c4014d62f568f67989fb2aece98f598136bf0c137780dfde16fe5a090595ecac"
   },
   "abide-film-20261203-9x16.mp4": {
-   "bytes": 8718667,
-   "sha256": "a7cea9074a151e79a91daa56bafbaf12294c9ebb0387349b936f2cefde0036d9"
+   "bytes": 8628367,
+   "sha256": "8b3855481800a5e492cce52e6cd98a3e9f291c381e051b005a2c08c32891b195"
   },
   "abide-film-20261203.mp4": {
-   "bytes": 7806944,
-   "sha256": "ca8f041f52bee5f8919d60fc042bdae384669f696a40bbf99baee946188b2534"
+   "bytes": 7663351,
+   "sha256": "a579d5134b38103dc175ffacaf020a5f852ec392ea51bd17c17ac064508cc6a1"
   },
   "abide-hero-20261203.png": {
    "bytes": 299302,
@@ -27,8 +27,8 @@
    "sha256": "f15806b77141962f271531825345780fee9b3b6777daa23f396beff558710433"
   },
   "abide-teaser-20261203.gif": {
-   "bytes": 2675693,
-   "sha256": "c6b8bba6caf33a1e55b707917d4354d2df65515ebe00d10e22f3eff04cafee3e"
+   "bytes": 2591464,
+   "sha256": "e983942aa878c2b72cb26e296f94d4e69e3ea32cb6517762dafe090cdb86975c"
   }
  }
 }
